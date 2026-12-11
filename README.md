@@ -54,5 +54,5 @@
 ## - CountVectorizer
 ## - Multinomial Naive Bayes
 
-Aurther
-Data Analysis| Language Detection
+# Aurther
+## Data Analysis| Language Detection
