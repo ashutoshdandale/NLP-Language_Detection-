@@ -20,7 +20,7 @@
 
 
 # Project Overview
-## This project uses Natural Language Processing (NLP) and Machine Learning to identify the language of a given sentence or text. The model automatically predicts the language based on   ## the words in the input text.
+## This project uses Natural Language Processing (NLP) and Machine Learning to identify the language of a given sentence or text. The model automatically predicts the language based on the words in the input text.
 ## 3. Problem Statement
 ## In today's digital world, people communicate using different languages across websites, applications, and social media platforms. Identifying the language of text manually can be       ## difficult and time-consuming.   
 
