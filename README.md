@@ -11,3 +11,4 @@
 
 ## [📄 View Real-World Problem Solutions – NLP (PDF)](./Real-World%20Problem%20Solutions%20%20%E2%80%93%20NLP.pdf)
 
+## [🎥 Watch Customer Churn Project Screen Recording](./Screen%20Recording%202026-12-10%20175406.mp4)
