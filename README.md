@@ -41,8 +41,8 @@
 
 
 # 5. Project Workflow
-## 1. Import the required Python libraries.
-## 2. Extract the dataset from the ZIP file.
+### 1. Import the required Python libraries.
+### 2. Extract the dataset from the ZIP file.
 ## 3. Load the dataset using Pandas.
 ## 4. Check data types and missing values.
 ## 5. Analyze the distribution of languages.
