@@ -27,7 +27,7 @@
 ## 📁 Project Structure
 
 ```text
-NLP-Language-Detection/
+# NLP-Language-Detection/
 ## ├── A NLP language dectection.ipynb         
 ## ├──  Dataset.xlsx          
 ## ├── NLP Analysis.pdf                         
