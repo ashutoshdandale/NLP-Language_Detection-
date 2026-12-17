@@ -72,3 +72,57 @@
 
 # Aurther
 ## Data Analysis| Language Detection
+
+
+
+
+# NLP Language Detection
+
+## Project Structure
+
+```text
+NLP-Language-Detection/
+│
+├── A NLP language detection.ipynb
+├── Dataset.xlsx
+├── NLP Analysis.pdf
+├── Real-World Problem Solutions – NLP.pdf
+├── Screen Recording 2026-12-10 175406.mp4
+└── README.md
+```
+
+## Project Overview
+
+The goal of this project is to develop a Machine Learning model that automatically identifies different languages from text data.
+
+## Dataset Overview
+
+| Description | Details |
+|---|---|
+| Dataset Name | Language Detection |
+| Total Records | 10,338 |
+| Total Columns | 2 |
+| Columns | Text, Language |
+| Language Classes | 17 |
+
+## Project Workflow
+
+1. Import the required Python libraries.
+2. Extract the dataset from the ZIP file.
+3. Load the dataset using Pandas.
+4. Check data types and missing values.
+5. Analyze the distribution of languages.
+6. Convert text into numerical features using CountVectorizer.
+7. Split the dataset into training and testing sets.
+8. Train the model using Multinomial Naive Bayes.
+9. Predict the language of new text.
+
+## Tools and Technologies
+
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Scikit-learn
+- CountVectorizer
+- Multinomial Naive Bayes
