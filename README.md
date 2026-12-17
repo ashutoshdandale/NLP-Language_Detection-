@@ -40,25 +40,6 @@
 
 
 
-# 5. Project Workflow
-### 1. Import the required Python libraries.
-### 2. Extract the dataset from the ZIP file.
-## 3. Load the dataset using Pandas.
-## 4. Check data types and missing values.
-## 5. Analyze the distribution of languages.
-## 6. Convert text into numerical features using CountVectorizer.
-## 7. Split the dataset into training and testing sets.
-## 8. Train the model using MultinomialNB.
-## 9. Predict the language of new text.
-# 6. Tools and Technologies
-## - Python
-## - Jupyter Notebook
-## - Pandas and NumPy
-## - Scikit-learn
-## - NLP
-## - CountVectorizer
-## - Multinomial Naive Bayes
-
 # Aurther
 ## Data Analysis| Language Detection
 
