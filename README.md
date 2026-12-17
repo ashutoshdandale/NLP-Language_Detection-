@@ -76,6 +76,8 @@ The goal of this project is to develop a Machine Learning model that automatical
 - NumPy
 - Scikit-learn
 - CountVectorizer
+
+# Auther
 - Multinomial Naive Bayes
 
 
