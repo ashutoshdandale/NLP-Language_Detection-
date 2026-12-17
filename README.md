@@ -29,6 +29,11 @@
 # PROJECT STRUCTURE
 
 ```text
+# NLP LANGUAGE DETECTION
+
+# PROJECT STRUCTURE
+
+```text
 NLP-Language-Detection/
 │
 ├── A NLP language detection.ipynb
@@ -37,6 +42,7 @@ NLP-Language-Detection/
 ├── Real-World Problem Solutions – NLP.pdf
 ├── Screen Recording 2026-12-10 175406.mp4
 └── README.md
+```
 
 # PROJECT OVERVIEW
 
@@ -73,19 +79,6 @@ The goal of this project is to develop a Machine Learning model that automatical
 - Scikit-learn
 - CountVectorizer
 - Multinomial Naive Bayes
-
-
-# Aurther
-## Data Analysis| Language Detection
-
-
-
-## - Pandas and NumPy
-## - Scikit-learn
-## - NLP
-## - CountVectorizer
-## - Multinomial Naive Bayes
-
 
 
 
