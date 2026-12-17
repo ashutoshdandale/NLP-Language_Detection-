@@ -24,6 +24,17 @@
 ## 3. Problem Statement
 ## In today's digital world, people communicate using different languages across websites, applications, and social media platforms. Identifying the language of text manually can be       difficult and time-consuming.   
 
+## 📁 Project Structure
+
+```text
+NLP-Language-Detection/
+## ├── A NLP language dectection.ipynb         
+## ├──  Dataset.xlsx          
+## ├── NLP Analysis.pdf                         
+## ├── Real-World Problem Solutions – NLP.pdf   
+## ├── Screen Recording 2026-12-10 175406.mp4  
+## └── README.md
+                                
 ## The goal of this project is to develop a Machine Learning model that automatically identifies different languages from text data.
 # 4. Dataset Overview
 ## Description	Details
