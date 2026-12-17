@@ -31,13 +31,12 @@
 ```text
 NLP-Language-Detection/
 │
-## ├── A NLP language detection.ipynb
+├── A NLP language detection.ipynb
 ├── Dataset.xlsx
 ├── NLP Analysis.pdf
 ├── Real-World Problem Solutions – NLP.pdf
 ├── Screen Recording 2026-12-10 175406.mp4
 └── README.md
-```
 
 # PROJECT OVERVIEW
 
