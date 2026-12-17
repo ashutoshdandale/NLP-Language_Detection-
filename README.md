@@ -28,10 +28,8 @@
 
 # PROJECT STRUCTURE
 
-```text
-# NLP LANGUAGE DETECTION
 
-# PROJECT STRUCTURE
+
 
 ```text
 NLP-Language-Detection/
