@@ -24,20 +24,56 @@
 ## 3. Problem Statement
 ## In today's digital world, people communicate using different languages across websites, applications, and social media platforms. Identifying the language of text manually can be       difficult and time-consuming.   
 
-## 📁 Project Structure
+## 📁 # NLP LANGUAGE DETECTION
+
+# PROJECT STRUCTURE
 
 ```text
+NLP-Language-Detection/
+│
+├── A NLP language detection.ipynb
+├── Dataset.xlsx
+├── NLP Analysis.pdf
+├── Real-World Problem Solutions – NLP.pdf
+├── Screen Recording 2026-12-10 175406.mp4
+└── README.md
+```
 
-                              
-## The goal of this project is to develop a Machine Learning model that automatically identifies different languages from text data.
-# 4. Dataset Overview
-## Description	Details
-## Dataset name	Language Detection
-## Total records	10,338 (as stated in notebook overview)
-## Total columns	2
-## Columns	Text, Language
-## Language classes	17
+# PROJECT OVERVIEW
 
+The goal of this project is to develop a Machine Learning model that automatically identifies different languages from text data.
+
+# DATASET OVERVIEW
+
+| Description | Details |
+|---|---|
+| Dataset Name | Language Detection |
+| Total Records | 10,338 |
+| Total Columns | 2 |
+| Columns | Text, Language |
+| Language Classes | 17 |
+
+# PROJECT WORKFLOW
+
+1. Import the required Python libraries.
+2. Extract the dataset from the ZIP file.
+3. Load the dataset using Pandas.
+4. Check data types and missing values.
+5. Analyze the distribution of languages.
+6. Convert text into numerical features using CountVectorizer.
+7. Split the dataset into training and testing sets.
+8. Train the model using Multinomial Naive Bayes.
+9. Predict the language of new text.
+
+# TOOLS AND TECHNOLOGIES
+
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Scikit-learn
+- CountVectorizer
+- Multinomial Naive Bayes
 
 
 # Aurther
