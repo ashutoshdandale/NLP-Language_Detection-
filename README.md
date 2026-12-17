@@ -27,14 +27,8 @@
 ## 📁 Project Structure
 
 ```text
-# NLP-Language-Detection/
-## ├── A NLP language dectection.ipynb         
-## ├──  Dataset.xlsx          
-## ├── NLP Analysis.pdf                         
-## ├── Real-World Problem Solutions – NLP.pdf   
-## ├── Screen Recording 2026-12-10 175406.mp4  
-## └── README.md
-                                
+
+                              
 ## The goal of this project is to develop a Machine Learning model that automatically identifies different languages from text data.
 # 4. Dataset Overview
 ## Description	Details
@@ -69,38 +63,7 @@
 ## Data Analysis| Language Detection
 
 
-# NLP-Language-Detection/
-## ├── A NLP language dectection.ipynb         
-## ├──  Dataset.xlsx          
-## ├── NLP Analysis.pdf                         
-## ├── Real-World Problem Solutions – NLP.pdf   
-## ├── Screen Recording 2026-12-10 175406.mp4  
-## └── README.md
-                                
-## The goal of this project is to develop a Machine Learning model that automatically identifies different languages from text data.
-# 4. Dataset Overview
-## Description	Details
-## Dataset name	Language Detection
-## Total records	10,338 (as stated in notebook overview)
-## Total columns	2
-## Columns	Text, Language
-## Language classes	17
 
-
-
-# 5. Project Workflow
-## 1. Import the required Python libraries.
-## 2. Extract the dataset from the ZIP file.
-## 3. Load the dataset using Pandas.
-## 4. Check data types and missing values.
-## 5. Analyze the distribution of languages.
-## 6. Convert text into numerical features using CountVectorizer.
-## 7. Split the dataset into training and testing sets.
-## 8. Train the model using MultinomialNB.
-## 9. Predict the language of new text.
-# 6. Tools and Technologies
-## - Python
-## - Jupyter Notebook
 ## - Pandas and NumPy
 ## - Scikit-learn
 ## - NLP
